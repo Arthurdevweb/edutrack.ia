@@ -1,0 +1,60 @@
+﻿=== Initialize ===
+Session: 42dd25ef-c35b-4985-ab40-cf9f15861bfc
+
+=== Create API Group: subjects ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"code\":\"ERROR_FATAL\",\"message\":\"Unable to locate input: name\"}"}]},"jsonrpc":"2.0","id":2}
+
+
+Subjects API Group ID: 
+
+=== Create GET /subjects ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 125","error":"Bad Request","statusCode":400}
+
+=== Create GET /subjects/{id} ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 125","error":"Bad Request","statusCode":400}
+
+=== Create POST /subjects ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 125","error":"Bad Request","statusCode":400}
+
+=== Create PATCH /subjects/{id} ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 125","error":"Bad Request","statusCode":400}
+
+=== Create DELETE /subjects/{id} ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 125","error":"Bad Request","statusCode":400}
+
+=== Create API Group: academic_tasks ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"code\":\"ERROR_FATAL\",\"message\":\"Unable to locate input: name\"}"}]},"jsonrpc":"2.0","id":8}
+
+
+Academic Tasks API Group ID: 
+
+=== Create GET /academic_tasks ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 125","error":"Bad Request","statusCode":400}
+
+=== Create GET /academic_tasks/{id} ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 126","error":"Bad Request","statusCode":400}
+
+=== Create POST /academic_tasks ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 126","error":"Bad Request","statusCode":400}
+
+=== Create PATCH /academic_tasks/{id} ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 126","error":"Bad Request","statusCode":400}
+
+=== Create DELETE /academic_tasks/{id} ===
+Status: 400
+{"message":"Unexpected token , in JSON at position 126","error":"Bad Request","statusCode":400}
+
+=== DONE! All CRUD endpoints created ===

@@ -1,0 +1,38 @@
+﻿=== Initialize ===
+Session: 3dde1050-e289-4d93-bc75-ca3cdc10dab8
+
+=== Get getApiGroup schema ===
+getApiGroup schema:
+{
+    "name":  "getApiGroup",
+    "title":  "getApiGroup",
+    "description":  "Retrieves details for a specific API group.",
+    "inputSchema":  {
+                        "type":  "object",
+                        "properties":  {
+                                           "workspace_id":  {
+                                                                "type":  "number",
+                                                                "description":  "ID of the Xano workspace. Required."
+                                                            },
+                                           "apigroup_id":  {
+                                                               "type":  "number",
+                                                               "description":  "ID of the API group to retrieve. Required."
+                                                           },
+                                           "include_xanoscript":  {
+                                                                      "type":  "boolean"
+                                                                  }
+                                       },
+                        "additionalProperties":  false,
+                        "$schema":  "http://json-schema.org/draft-07/schema#"
+                    },
+    "_meta":  {
+
+              }
+}
+
+=== Get API Group Authentication (ID: 417910) ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"id\":417910,\"created_at\":\"2026-06-06 01:00:44+0000\",\"updated_at\":\"2026-06-06 01:00:45+0000\",\"name\":\"Authentication\",\"description\":\"This group provides endpoints for user login, signup, and reset password, returning authentication tokens and user records.\",\"docs\":\"\",\"guid\":\"shdR4Qpxd9Dz0gjoZoUQ7Ecwg1A\",\"branch\":\"v1\",\"canonical\":\"yxe9oBQJ\",\"swagger\":true,\"documentation\":{\"link\":\"http://backend/apispec:yxe9oBQJ:v1?type=json\"},\"tag\":[\"xano:quick-start\"],\"xanoscript\":{\"value\":\"// This group provides endpoints for user login, signup, and reset password, returning authentication tokens and user records.\\napi_group Authentication {\\n  canonical = \\\"yxe9oBQJ\\\"\\n  tags = [\\\"xano:quick-start\\\"]\\n}\",\"status\":\"ok\"},\"input\":[]}"}]},"jsonrpc":"2.0","id":3}
+
+

@@ -1,0 +1,69 @@
+﻿=== Initialize ===
+Session: f311e53b-9a6d-42eb-894b-5977fce456c3
+
+=== Get createApiGroup tool schema ===
+createApiGroup schema:
+{
+    "name":  "createApiGroup",
+    "title":  "createApiGroup",
+    "description":  "Creates a new API group in a workspace.",
+    "inputSchema":  {
+                        "type":  "object",
+                        "properties":  {
+                                           "xanoscript":  {
+                                                              "type":  "string"
+                                                          },
+                                           "workspace_id":  {
+                                                                "type":  "number",
+                                                                "description":  "ID of the Xano workspace. Required."
+                                                            },
+                                           "branch":  {
+                                                          "type":  "string",
+                                                          "description":  "Optional. Target branch name."
+                                                      },
+                                           "include_xanoscript":  {
+                                                                      "type":  "boolean"
+                                                                  }
+                                       },
+                        "additionalProperties":  false,
+                        "$schema":  "http://json-schema.org/draft-07/schema#"
+                    },
+    "_meta":  {
+
+              }
+}
+
+---
+createAPI schema:
+{
+    "name":  "createAPI",
+    "title":  "createAPI",
+    "description":  "Creates a new API endpoint using XanoScript.",
+    "inputSchema":  {
+                        "type":  "object",
+                        "properties":  {
+                                           "xanoscript":  {
+                                                              "type":  "string"
+                                                          },
+                                           "workspace_id":  {
+                                                                "type":  "number",
+                                                                "description":  "ID of the Xano workspace. Required."
+                                                            },
+                                           "apigroup_id":  {
+                                                               "type":  "number",
+                                                               "description":  "ID of the API group. Required."
+                                                           },
+                                           "branch":  {
+                                                          "type":  "string"
+                                                      },
+                                           "include_xanoscript":  {
+                                                                      "type":  "boolean"
+                                                                  }
+                                       },
+                        "additionalProperties":  false,
+                        "$schema":  "http://json-schema.org/draft-07/schema#"
+                    },
+    "_meta":  {
+
+              }
+}

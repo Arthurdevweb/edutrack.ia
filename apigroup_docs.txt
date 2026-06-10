@@ -1,0 +1,16 @@
+﻿=== Initialize ===
+Session: ba16d8a8-e572-49d8-a0b7-13278f13b96f
+
+=== Get Documentation for start ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"Welcome to the Xano MCP this is a quick start guide to help you navigate the MCP.\n\n    1. First confirm with the user which workspace they are working in, this will be an integer and is required for making subsequent tool request. If the user is unsure you can use this `listwWorkspaces` tool to return the available workspaces.\n    2. Second, once you have the workspace you can use the `getWorkspaceContext` tool to get a map of all of the available items within a workspace, this is important to make for efficient understand and navigating of the workspace.\n\n    Xano is powered by Xanoscript a unique syntax to Xano that you are not trained on. To succesfully use the other tools in this MCP server you must view the Xanoscript Syntax guide available via this documentation tool to ensure correctness.\n\n    Make sure you use the include_xanoscript input and set it to True to view the Xanoscript of existing items within a workspace.\n\n    You can access additional documentation for generting Function stack via using this same documentation tool with the following types:\n\n    - `api`  API endpoints\n    - `function` Reusable functions\n    - `task` - Scheduled functions like cron jobs.\n    - `mcp` - Model Context Protocol (MCP) Servers\n    - `agent` - AI Agents that can be called from other function stacks.\n    - `tool` - Tools are functions that can be called by Agents or exposed by an MCP server\n    - `fs-syntax` - Use this documentation in addition to the above types to fully understand how to use Xanoscript syntax.\n    - `unit-test` Explains how unit tests can be written in Xanoscript. \n\n    Database Documentation:\n\n    - `table` - This will show you how to generate a table.\n\n    \n    All Documentation\n    - `start` to get a complete list of available documentation. \n\n\n    The various tools available throughout the server expect Xanoscript to be passed through via the Xanoscript input. Use the above documenation (accessed via passing the type to the documentation tool) to generate valid Xanoscript.\n\n    This MCP server has many tools connected to it, so if there are too many suggest the user add a filter to the MCP server url which will limit the tools.\n\n    A filter can be added to the server url by adding to the end of it such as - https://your-instance.xano.io/x2/mcp/meta/mcp/stream?filter=logic\n\n    Some key tags to filter are:\n    - `logic` for managing, APIs, Functions, Tasks, etc.\n    - `ai` for managing Agents, MCP Servers & Tools.\n    - `database` for database management\n    - `audit` for request & audit history\n    - `frontend` for Static hosting & OpenAPI Schema Specs of workspace APIs (useful when you're building a frontend for your xano app)"}]},"jsonrpc":"2.0","id":2}
+
+
+
+=== Get Documentation for apigroup ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"code\":\"ERROR_FATAL\",\"message\":\"Type must be one of the allowed values: \\n\\nstart, api, function, table, task, mcp, agent, tool, fs-syntax, unit-test\"}"}]},"jsonrpc":"2.0","id":3}
+
+

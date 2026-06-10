@@ -1,0 +1,73 @@
+﻿=== Initialize ===
+Session: 43b4448f-7d1b-4bc8-a422-b411352158dc
+=== Create GET /subjects ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"id\":3930348,\"created_at\":\"2026-06-07 18:04:20+0000\",\"updated_at\":\"2026-06-07 18:04:20+0000\",\"name\":\"subjects\",\"description\":\"Lista todas as disciplinas\",\"docs\":\"\",\"guid\":\"8nsvTEGgomhnDGp6tbtRiDJtOg0\",\"auth\":false,\"cache\":{\"active\":false,\"ttl\":3600,\"input\":true,\"auth\":true,\"datasource\":true,\"ip\":false,\"headers\":[],\"env\":[]},\"verb\":\"GET\",\"input\":[{\"name\":\"page\",\"type\":\"int\",\"description\":\"Numero da pagina\",\"nullable\":false,\"default\":\"1\",\"required\":false,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"per_page\",\"type\":\"int\",\"description\":\"Itens por pagina\",\"nullable\":false,\"default\":\"20\",\"required\":false,\"access\":\"public\",\"style\":\"single\"}],\"tag\":[],\"draft_updated_at\":null,\"xanoscript\":null}"}]},"jsonrpc":"2.0","id":2}
+
+
+
+=== Create GET /subjects/{id} ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"id\":3930349,\"created_at\":\"2026-06-07 18:04:23+0000\",\"updated_at\":\"2026-06-07 18:04:23+0000\",\"name\":\"subjects/{subjects_id}\",\"description\":\"Retorna uma disciplina especifica pelo ID\",\"docs\":\"\",\"guid\":\"SALNNeej1FzzsxfXMn2HWt7An_g\",\"auth\":false,\"cache\":{\"active\":false,\"ttl\":3600,\"input\":true,\"auth\":true,\"datasource\":true,\"ip\":false,\"headers\":[],\"env\":[]},\"verb\":\"GET\",\"input\":[{\"name\":\"subjects_id\",\"type\":\"int\",\"description\":\"ID da disciplina\",\"nullable\":false,\"default\":\"0\",\"required\":true,\"access\":\"public\",\"style\":\"single\"}],\"tag\":[],\"draft_updated_at\":null,\"xanoscript\":null}"}]},"jsonrpc":"2.0","id":3}
+
+
+
+=== Create POST /subjects ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"id\":3930350,\"created_at\":\"2026-06-07 18:04:26+0000\",\"updated_at\":\"2026-06-07 18:04:26+0000\",\"name\":\"subjects\",\"description\":\"Cria uma nova disciplina\",\"docs\":\"\",\"guid\":\"bE95FbG_RKb7uLkdlRVA1_PoI7w\",\"auth\":false,\"cache\":{\"active\":false,\"ttl\":3600,\"input\":true,\"auth\":true,\"datasource\":true,\"ip\":false,\"headers\":[],\"env\":[]},\"verb\":\"POST\",\"input\":[{\"name\":\"nome\",\"type\":\"text\",\"description\":\"Nome da disciplina\",\"nullable\":false,\"default\":\"\",\"required\":true,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"professor\",\"type\":\"text\",\"description\":\"Nome do professor\",\"nullable\":false,\"default\":\"\",\"required\":true,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"carga_horaria\",\"type\":\"int\",\"description\":\"Carga horaria em horas\",\"nullable\":false,\"default\":\"0\",\"required\":true,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"descricao\",\"type\":\"text\",\"description\":\"Descricao da disciplina\",\"nullable\":false,\"default\":\"\",\"required\":false,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"data_inicio\",\"type\":\"date\",\"description\":\"Data de inicio\",\"nullable\":false,\"default\":\"\",\"required\":false,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"data_fim\",\"type\":\"date\",\"description\":\"Data de termino\",\"nullable\":false,\"default\":\"\",\"required\":false,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"user_id\",\"type\":\"int\",\"description\":\"ID do usuario proprietario\",\"nullable\":false,\"default\":\"0\",\"required\":true,\"access\":\"public\",\"style\":\"single\"}],\"tag\":[],\"draft_updated_at\":null,\"xanoscript\":null}"}]},"jsonrpc":"2.0","id":4}
+
+
+
+=== Create PATCH /subjects/{id} ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"id\":3930351,\"created_at\":\"2026-06-07 18:04:28+0000\",\"updated_at\":\"2026-06-07 18:04:28+0000\",\"name\":\"subjects/{subjects_id}\",\"description\":\"Atualiza uma disciplina existente\",\"docs\":\"\",\"guid\":\"Jg14Owl6s6IscdJtPzt7N13b0XU\",\"auth\":false,\"cache\":{\"active\":false,\"ttl\":3600,\"input\":true,\"auth\":true,\"datasource\":true,\"ip\":false,\"headers\":[],\"env\":[]},\"verb\":\"PATCH\",\"input\":[{\"name\":\"subjects_id\",\"type\":\"int\",\"description\":\"ID da disciplina\",\"nullable\":false,\"default\":\"0\",\"required\":true,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"nome\",\"type\":\"text\",\"description\":\"Nome da disciplina\",\"nullable\":false,\"default\":\"\",\"required\":false,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"professor\",\"type\":\"text\",\"description\":\"Nome do professor\",\"nullable\":false,\"default\":\"\",\"required\":false,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"carga_horaria\",\"type\":\"int\",\"description\":\"Carga horaria em horas\",\"nullable\":false,\"default\":\"0\",\"required\":false,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"descricao\",\"type\":\"text\",\"description\":\"Descricao da disciplina\",\"nullable\":false,\"default\":\"\",\"required\":false,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"data_inicio\",\"type\":\"date\",\"description\":\"Data de inicio\",\"nullable\":false,\"default\":\"\",\"required\":false,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"data_fim\",\"type\":\"date\",\"description\":\"Data de termino\",\"nullable\":false,\"default\":\"\",\"required\":false,\"access\":\"public\",\"style\":\"single\"}],\"tag\":[],\"draft_updated_at\":null,\"xanoscript\":null}"}]},"jsonrpc":"2.0","id":5}
+
+
+
+=== Create DELETE /subjects/{id} ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"code\":\"ERROR_CODE_SYNTAX_ERROR\",\"message\":\"Syntax error: unexpected 'db.delete'\",\"payload\":{\"char\":411,\"line\":14,\"col\":4,\"error_line\":\"    db.delete subjects {\",\"error_snippet\":\"db.delete subjects {\"}}"}]},"jsonrpc":"2.0","id":6}
+
+
+
+=== Create GET /academic_tasks ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"id\":3930352,\"created_at\":\"2026-06-07 18:04:32+0000\",\"updated_at\":\"2026-06-07 18:04:32+0000\",\"name\":\"academic_tasks\",\"description\":\"Lista todas as tarefas academicas\",\"docs\":\"\",\"guid\":\"hfds02tAG-0-lIM5XVF0JmY-GJk\",\"auth\":false,\"cache\":{\"active\":false,\"ttl\":3600,\"input\":true,\"auth\":true,\"datasource\":true,\"ip\":false,\"headers\":[],\"env\":[]},\"verb\":\"GET\",\"input\":[{\"name\":\"page\",\"type\":\"int\",\"description\":\"Numero da pagina\",\"nullable\":false,\"default\":\"1\",\"required\":false,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"per_page\",\"type\":\"int\",\"description\":\"Itens por pagina\",\"nullable\":false,\"default\":\"20\",\"required\":false,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"subject_id\",\"type\":\"int\",\"description\":\"Filtrar por disciplina\",\"nullable\":false,\"default\":\"0\",\"required\":false,\"access\":\"public\",\"style\":\"single\"}],\"tag\":[],\"draft_updated_at\":null,\"xanoscript\":null}"}]},"jsonrpc":"2.0","id":7}
+
+
+
+=== Create GET /academic_tasks/{id} ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"id\":3930353,\"created_at\":\"2026-06-07 18:04:35+0000\",\"updated_at\":\"2026-06-07 18:04:35+0000\",\"name\":\"academic_tasks/{academic_tasks_id}\",\"description\":\"Retorna uma tarefa academica especifica pelo ID\",\"docs\":\"\",\"guid\":\"4L0tp47cr9i1iGEj9UWWW0H5-W8\",\"auth\":false,\"cache\":{\"active\":false,\"ttl\":3600,\"input\":true,\"auth\":true,\"datasource\":true,\"ip\":false,\"headers\":[],\"env\":[]},\"verb\":\"GET\",\"input\":[{\"name\":\"academic_tasks_id\",\"type\":\"int\",\"description\":\"ID da tarefa academica\",\"nullable\":false,\"default\":\"0\",\"required\":true,\"access\":\"public\",\"style\":\"single\"}],\"tag\":[],\"draft_updated_at\":null,\"xanoscript\":null}"}]},"jsonrpc":"2.0","id":8}
+
+
+
+=== Create POST /academic_tasks ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"id\":3930354,\"created_at\":\"2026-06-07 18:04:37+0000\",\"updated_at\":\"2026-06-07 18:04:37+0000\",\"name\":\"academic_tasks\",\"description\":\"Cria uma nova tarefa academica\",\"docs\":\"\",\"guid\":\"00jvpPMpcsMZGxIjY8lRd0QqKX8\",\"auth\":false,\"cache\":{\"active\":false,\"ttl\":3600,\"input\":true,\"auth\":true,\"datasource\":true,\"ip\":false,\"headers\":[],\"env\":[]},\"verb\":\"POST\",\"input\":[{\"name\":\"titulo\",\"type\":\"text\",\"description\":\"Titulo da tarefa\",\"nullable\":false,\"default\":\"\",\"required\":true,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"descricao\",\"type\":\"text\",\"description\":\"Descricao da tarefa\",\"nullable\":false,\"default\":\"\",\"required\":false,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"data_vencimento\",\"type\":\"date\",\"description\":\"Data de vencimento\",\"nullable\":false,\"default\":\"\",\"required\":false,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"status\",\"type\":\"text\",\"description\":\"Status da tarefa (pendente, em_andamento, concluida)\",\"nullable\":false,\"default\":\"\",\"required\":true,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"subject_id\",\"type\":\"int\",\"description\":\"ID da disciplina associada\",\"nullable\":false,\"default\":\"0\",\"required\":true,\"access\":\"public\",\"style\":\"single\"}],\"tag\":[],\"draft_updated_at\":null,\"xanoscript\":null}"}]},"jsonrpc":"2.0","id":9}
+
+
+
+=== Create PATCH /academic_tasks/{id} ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"id\":3930355,\"created_at\":\"2026-06-07 18:04:39+0000\",\"updated_at\":\"2026-06-07 18:04:39+0000\",\"name\":\"academic_tasks/{academic_tasks_id}\",\"description\":\"Atualiza uma tarefa academica existente\",\"docs\":\"\",\"guid\":\"033XFMPkE7cH6LwQmJAaJvDsT8Y\",\"auth\":false,\"cache\":{\"active\":false,\"ttl\":3600,\"input\":true,\"auth\":true,\"datasource\":true,\"ip\":false,\"headers\":[],\"env\":[]},\"verb\":\"PATCH\",\"input\":[{\"name\":\"academic_tasks_id\",\"type\":\"int\",\"description\":\"ID da tarefa\",\"nullable\":false,\"default\":\"0\",\"required\":true,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"titulo\",\"type\":\"text\",\"description\":\"Titulo da tarefa\",\"nullable\":false,\"default\":\"\",\"required\":false,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"descricao\",\"type\":\"text\",\"description\":\"Descricao da tarefa\",\"nullable\":false,\"default\":\"\",\"required\":false,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"data_vencimento\",\"type\":\"date\",\"description\":\"Data de vencimento\",\"nullable\":false,\"default\":\"\",\"required\":false,\"access\":\"public\",\"style\":\"single\"},{\"name\":\"status\",\"type\":\"text\",\"description\":\"Status da tarefa\",\"nullable\":false,\"default\":\"\",\"required\":false,\"format\":\"\",\"access\":\"public\",\"style\":\"single\",\"validators\":{\"trim\":true}},{\"name\":\"subject_id\",\"type\":\"int\",\"description\":\"ID da disciplina associada\",\"nullable\":false,\"default\":\"0\",\"required\":false,\"access\":\"public\",\"style\":\"single\"}],\"tag\":[],\"draft_updated_at\":null,\"xanoscript\":null}"}]},"jsonrpc":"2.0","id":10}
+
+
+
+=== Create DELETE /academic_tasks/{id} ===
+Status: 200
+event: message
+data: {"result":{"content":[{"type":"text","text":"{\"code\":\"ERROR_CODE_SYNTAX_ERROR\",\"message\":\"Syntax error: unexpected 'db.delete'\",\"payload\":{\"char\":449,\"line\":14,\"col\":4,\"error_line\":\"    db.delete academic_tasks {\",\"error_snippet\":\"db.delete academic_tasks {\"}}"}]},"jsonrpc":"2.0","id":11}
+
+
+
+=== DONE ===

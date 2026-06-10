@@ -1,0 +1,237 @@
+﻿=== STEP 1: Initialize ===
+Init Status: 200, Session: e874f4fe-311d-466c-a4d7-dd7a85e78200
+
+=== STEP 2: List tools ===
+Tools Status: 200
+API-related tools found:
+  - getApiSwagger: Returns the JSON output of the OpenAPI (Swagger) specification for a given API's REST endpoint.
+  - updateAPISecurity: Updates an API endpoint's security configuration and access controls.
+  - deleteAPI: Deletes an API endpoint permanently.
+  - getAPI: Retrieves a specific API endpoint by ID.
+  - updateAPI: Updates an API endpoint's code, settings, and authentication rules.
+  - listAPIs: Lists API endpoints within a specific API group.
+  - createAPI: Creates a new API endpoint using XanoScript.
+  - getApiGroupSwagger: Returns the JSON output of the OpenAPI (Swagger) specification for a given API group's REST endpoints.
+  - updateApiGroupSecurity: Updates security settings for an API group.
+  - deleteApiGroup: Deletes an API group and all its endpoints.
+  - getApiGroup: Retrieves details for a specific API group.
+  - updateApiGroup: Updates an existing API group.
+  - listAPIGroups: Lists API groups in a Xano workspace.
+  - createApiGroup: Creates a new API group in a workspace.
+  - getWorkspaceOpenApi: Returns the JSON output of the OpenAPI (Swagger) specification for all API groups in a workspace.
+  - searchApiRequestHistory: Searches API request history within a specified Xano workspace. Allows for complex filtering (e.g., by status, verb) and sorting of request logs.
+  - getApiRequestHistory: Lists API request history for a specified Xano workspace. Supports pagination and basic filtering by branch, API ID, or query ID.
+
+All available tools:
+  - searchAuditLogs
+  - listAuditLogs
+  - getLoggedInUser
+  - documentation
+  - getPlatform
+  - listPlatforms
+  - getTenantClusterLicense
+  - updateTenantClusterLicense
+  - deleteTenantCluster
+  - getTenantCluster
+  - updateTenantCluster
+  - listTenantClusters
+  - createTenantCluster
+  - updateAddonSecurity
+  - deleteAddon
+  - getAddon
+  - updateAddon
+  - listAddons
+  - createAddon
+  - updateAgentTriggerSecurity
+  - deleteAgentTrigger
+  - getAgentTrigger
+  - updateAgentTrigger
+  - listAgentTriggers
+  - createAgentTrigger
+  - deleteAgent
+  - getAgent
+  - updateAgent
+  - listAgents
+  - createAgent
+  - getApiSwagger
+  - updateAPISecurity
+  - deleteAPI
+  - getAPI
+  - updateAPI
+  - listAPIs
+  - createAPI
+  - getApiGroupSwagger
+  - updateApiGroupSecurity
+  - deleteApiGroup
+  - getApiGroup
+  - updateApiGroup
+  - listAPIGroups
+  - createApiGroup
+  - searchWorkspaceAuditLogs
+  - getWorkspaceAuditLogs
+  - setBranchLive
+  - deleteBranch
+  - getBranch
+  - updateBranch
+  - listBranches
+  - createBranch
+  - getWorkspaceContext
+  - deleteDataSource
+  - updateDataSource
+  - listDataSources
+  - createDataSource
+  - deleteFiles
+  - deleteFile
+  - listFiles
+  - uploadFile
+  - updateFunctionSecurity
+  - deleteFunction
+  - getFunction
+  - updateFunction
+  - searchFunctionRequestHistory
+  - getFunctionRequestHistory
+  - listFunctions
+  - createFunction
+  - updateMCPServerTriggerSecurity
+  - deleteMCPServerTrigger
+  - getMCPServerTrigger
+  - updateMCPServerTrigger
+  - listMcpServerTriggers
+  - createMCPServerTrigger
+  - deleteMCPServer
+  - getMCPServer
+  - updateMCPServer
+  - listMCPServers
+  - createMCPServer
+  - updateMiddlewareSecurity
+  - deleteMiddleware
+  - getMiddleware
+  - updateMiddleware
+  - searchMiddlewareRequestHistory
+  - getMiddlewareRequestHistory
+  - listmiddlewares
+  - createMiddleware
+  - getWorkspaceOpenApi
+  - listRealtimeTriggers
+  - deleteRealtimeChannel
+  - getRealtimeChannel
+  - updateRealtimeChannel
+  - listRealtimeChannels
+  - createRealtimeChannel
+  - importRelease
+  - exportRelease
+  - deleteRelease
+  - getRelease
+  - editRelease
+  - deployReleaseToWorkspace
+  - listReleases
+  - createRelease
+  - searchApiRequestHistory
+  - getApiRequestHistory
+  - updateStaticHostEnvironment
+  - deleteStaticHost
+  - getStaticHostBuild
+  - listStaticHostBuilds
+  - createStaticHostBuild
+  - listStaticHosts
+  - updateTableTriggerSecurity
+  - deleteTableTrigger
+  - getTableTrigger
+  - updateTableTrigger
+  - listWorkspaceTableTriggers
+  - createTableTrigger
+  - deleteTableContentBulk
+  - patchTableContentBulk
+  - addTableContentBulk
+  - deleteTableContentBySearch
+  - patchTableContentBySearch
+  - searchTableContent
+  - deleteTableContentItem
+  - getTableContentItem
+  - updateTableContentItem
+  - getTableContent
+  - addTableContent
+  - createBtreeIndex
+  - createSearchIndex
+  - createSpatialIndex
+  - createUniqueIndex
+  - createVectorIndex
+  - deleteTableIndex
+  - listTableIndexes
+  - replaceTableIndexes
+  - updateTableMetadata
+  - renameTableColumn
+  - deleteTableSchemaElement
+  - getTableSchemaElement
+  - getTableSchema
+  - updateTableSchema
+  - updateTableSecurity
+  - truncateTable
+  - deleteTable
+  - getTable
+  - updateTable
+  - getTables
+  - addTable
+  - updateTaskSecurity
+  - deleteTask
+  - getTask
+  - updateTask
+  - searchTaskRequestHistory
+  - getTaskRequestHistory
+  - listTasks
+  - createTask
+  - importTenantBackup
+  - exportTenantBackup
+  - deleteTenantBackup
+  - listTenantBackups
+  - createTenantBackup
+  - deployTenantRelease
+  - deleteTenantEnv
+  - getTenantEnv
+  - upsertTenantEnv
+  - getAllTenantEnv
+  - setAllTenantEnv
+  - listTenantEnvKeys
+  - impersonateTenant
+  - getTenantLicense
+  - updateTenantLicense
+  - deployTenantPlatform
+  - restoreTenantBackup
+  - swapTenantSnapshot
+  - deleteTenantSnapshot
+  - listTenantSnapshots
+  - createTenantSnapshot
+  - deleteTenant
+  - getTenant
+  - updateTenant
+  - listTenants
+  - createTenant
+  - updateToolSecurity
+  - deleteTool
+  - getTool
+  - updateTool
+  - searchToolRequestHistory
+  - getToolRequestHistory
+  - listTools
+  - createTool
+  - updateWorkspaceTriggerSecurity
+  - deleteWorkspaceTrigger
+  - getWorkspaceTrigger
+  - updateWorkspaceTrigger
+  - searchTriggerRequestHistory
+  - getTriggerRequestHistory
+  - listWorkspaceTriggers
+  - createWorkspaceTrigger
+  - runUnitTest
+  - listUnitTests
+  - updateWorkflowTestSecurity
+  - deleteWorkflowTest
+  - getWorkflowTest
+  - updateWorkflowTest
+  - listWorkflowTests
+  - createWorkflowTest
+  - deleteWorkspace
+  - getWorkspace
+  - updateWorkspace
+  - listWorkspaces
+  - addWorkspace
